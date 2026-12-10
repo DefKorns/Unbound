@@ -11,6 +11,12 @@ A desktop app that puts your own games, more systems and a few console settings 
 
 > **Status: beta in development.** There is no release yet. The first beta targets the Mega Drive Mini (the 2019 console, "Mini 1") on Windows. Other consoles and operating systems come later.
 
+## Why Unbound exists
+
+Project Lunar gave the Mega Drive Mini its first real way to run your own games, but the team behind it dissolved and development stopped with a lot left open. Then a data loss took the payloads and the RetroArch build that Project Lunar needs to install, so a console can no longer be reinstalled from it. Most people now use Hakchi CE, which was built for the Nintendo minis and later adapted to the Sega consoles.
+
+Unbound starts from that gap. The aim is to fix what stayed broken and to improve on what the community has, taking the best ideas from Project Lunar and from hakchi on the minis, in one app that anyone can use without a command line. It is written in the open, under a free licence, so that it does not stop when one person does.
+
 ## What it does
 
 - **Install once, then use the app.** The first run backs up your console, installs a small base system next to the stock one, and keeps the console bootable.
@@ -22,7 +28,7 @@ A desktop app that puts your own games, more systems and a few console settings 
 
 ## What you need
 
-- A Mega Drive Mini (Mini 1) and its USB cable.
+- A Mega Drive Mini (Mini 1) and a USB cable that carries data. The cable that comes with the console won't work.
 - A Windows PC. Unbound is portable: unzip it and run it, there is no installer.
 - Your own games. Unbound ships no ROMs, no firmware, no BIOS files and no cover art.
 
