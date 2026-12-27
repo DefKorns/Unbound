@@ -7,9 +7,9 @@
 
 # Unbound
 
-A desktop app that puts your own games, more systems and a few console settings on the Sega Mega Drive Mini, without the Project Lunar tools and without hakchi.
+A desktop app that puts your own games, more systems and a few console settings on the Sega Mega Drive Mini and Mega Drive Mini 2, without the Project Lunar tools and without hakchi.
 
-> **Status: beta in development.** There is no release yet. The first beta targets the Mega Drive Mini (the 2019 console, "Mini 1") on Windows. Other consoles and operating systems come later.
+> **Status: in testing.** There is no public download yet. The work covers the Mega Drive Mini (the 2019 console, "Mini 1") and the Mega Drive Mini 2, from a Windows PC. Other operating systems come later.
 
 ## Why Unbound exists
 
@@ -28,34 +28,36 @@ Unbound starts from that gap. The aim is to fix what stayed broken and to improv
 
 ## What you need
 
-- A Mega Drive Mini (Mini 1) and a USB cable that carries data. The cable that comes with the console won't work.
+- A Mega Drive Mini or a Mega Drive Mini 2 (or their Genesis versions).
+- A USB cable that carries data. The cable that comes with the console won't work. The Mini 2 needs a USB A to A cable, plugged into the player 2 controller port, not the micro-USB port.
 - A Windows PC. Unbound is portable: unzip it and run it, there is no installer.
+- Free disk space for the console backup: about 19 GB for a Mini 2, much less for a Mini 1. The app shows the exact figure before it starts.
 - Your own games. Unbound ships no ROMs, no firmware, no BIOS files and no cover art.
 
 ## First run
 
-1. **Before you start.** The app keeps its `Backups` folder next to the executable and tells you the free space needed. If you already have a backup of this console (Unbound's or a Project Lunar folder), you can point the app at it.
+1. **Before you start.** The app keeps its `Backups` folder next to the executable. If you already have a backup of a Mini 1 (Unbound's or a Project Lunar folder), you can point the app at it. For a Mini 2, choose its Unbound backup file.
 2. **Connect the console in FEL mode.** The app tells you how, and detects the console by itself.
-3. **Check and back up.** The app checks that this is a Mini 1 with a known firmware and reads a full backup of it.
+3. **Check and back up.** The app checks that it knows the console and its firmware, and reads a full backup of it.
 4. **Install.** It starts by itself after the backup. The progress shows on the TV too. Do not unplug the console from the moment it is found until the app says it is done.
 
 If the app cannot talk to the console, it says why. A missing USB driver on Windows is the most common cause.
 
 ## Your games
 
-- Drag a ROM into the app window, or use **Add game**. The app reads the ROM, looks it up (a bundled database, then ScreenScraper if you enter your own account in Settings) and fills in the form.
+- Drag a ROM into the app window, or use **Add game**. The app reads the ROM, looks it up (a bundled database first, then ScreenScraper or TheGamesDB) and fills in the form. You can enter your own ScreenScraper account in Settings; the password is kept in the Windows Credential Manager.
 - Sega CD and some other systems need BIOS files that the app cannot provide. Put them in the `Bios` folder next to the executable; at the next Sync the app offers to copy them to the console.
-- Dumps are never modified on your disk. The app keeps its own copy in the `Library` folder.
+- Your dumps are never modified. The app keeps its own copies next to the executable.
 
 ## Going back
 
-Open **Backups** in the app and choose Uninstall. The console returns to the factory state recorded in the backup, and the backup stays where it is. Keep the `Backups` folder: it is the only copy of your console's original data.
+Choose **Uninstall Unbound** for your console in the app. The console returns to the factory state recorded in the backup, and the backup stays where it is.
 
-## Building from source
+Keep the `Backups` folder: it is the only copy of your console's original data, and it is how the app knows your consoles. If you move the app to another folder, move its `Backups` and `Collections` folders with it.
 
-You need the .NET 10 SDK. Open the solution, build and run the `Anvil.App` project.
+## Source code
 
-Building sends Avalonia's anonymous build-time telemetry (project name hash, versions, operating system). It happens at compile time only; the built app sends nothing. Set `AVALONIA_TELEMETRY_OPTOUT=1` to opt out; it may be ignored when an Avalonia Community licence ticket is present on the machine.
+The source code is not in this repository yet.
 
 ## Licence
 
