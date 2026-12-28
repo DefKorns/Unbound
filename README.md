@@ -21,7 +21,8 @@ Unbound starts from that gap. The aim is to fix what stayed broken and to improv
 
 - **Install once, then use the app.** The first run backs up your console, installs a small base system next to the stock one, and keeps the console bootable.
 - **Your library on the console.** Add your own ROMs (cover, title, region and language versions), tick the ones you want, and a Sync puts exactly that on the console. Stock games can be kept, hidden or removed. Saves are mirrored to your PC.
-- **More systems.** Master System, Game Gear, 32X and Sega CD run through RetroArch cores, next to the Mega Drive games that the console's own emulator runs.
+- **More systems.** Master System, Game Gear and 32X run through RetroArch cores, next to the Mega Drive games that the console's own emulator runs.
+- **Sega CD.** On the Mini 2, cue sheets and ISO images are converted for the console's own emulator. CHD images run through RetroArch. On the Mini 1, Sega CD runs only through RetroArch: use a CHD or ISO image.
 - **Sync over USB or Wi-Fi.** The console can use a USB drive as game storage.
 - **Display and speed options.** Scanline strength per game and an optional, temperature-guarded overclock.
 - **A way back.** Uninstall puts the console back to the factory state from the backup the app made.
