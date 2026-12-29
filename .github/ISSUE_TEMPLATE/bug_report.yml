@@ -1,0 +1,68 @@
+name: Bug report
+description: Something in Unbound doesn't work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. The more of the fields below you fill in, the faster it can be fixed.
+
+        Never attach ROMs, disc images, BIOS files, firmware or console backups.
+  - type: dropdown
+    id: console
+    attributes:
+      label: Console
+      options:
+        - Mega Drive Mini (Europe)
+        - Genesis Mini (North America)
+        - Mega Drive Mini (Japan)
+        - Mega Drive Mini (Asia)
+        - Mega Drive Mini 2 (Europe)
+        - Genesis Mini 2 (North America)
+        - Mega Drive Mini 2 (Japan)
+    validations:
+      required: true
+  - type: dropdown
+    id: computer
+    attributes:
+      label: Computer
+      options:
+        - Windows
+        - Linux
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Unbound version
+      description: It is in the name of the file you downloaded.
+      placeholder: e.g. 0.1.0-alpha
+    validations:
+      required: true
+  - type: dropdown
+    id: connection
+    attributes:
+      label: How the console was connected
+      options:
+        - USB cable
+        - Wi-Fi
+        - Not connected
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what the app or the console showed.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+  - type: textarea
+    id: details
+    attributes:
+      label: Error details and screenshots
+      description: Paste the text from "Copy details" when the app offers it, or drag a photo or screenshot here. Remove names, folder paths, network names and addresses that you do not want to publish.

@@ -1,0 +1,28 @@
+name: Feature request
+description: An idea for Unbound
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What would you like to do?
+      description: The problem or the situation, not the solution yet.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How could Unbound help?
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Anything you tried or considered?
+  - type: dropdown
+    id: consoles
+    attributes:
+      label: Consoles it matters for
+      multiple: true
+      options:
+        - All
+        - Mega Drive Mini / Genesis Mini
+        - Mega Drive Mini 2 / Genesis Mini 2
