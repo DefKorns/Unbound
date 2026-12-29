@@ -35,12 +35,28 @@ Unbound starts from that gap. The aim is to fix what stayed broken and to improv
 - Free disk space for the console backup: about 19 GB for a Mini 2, much less for a Mini 1. The app shows the exact figure before it starts.
 - Your own games. Unbound ships no ROMs, no firmware, no BIOS files and no cover art.
 
+## Supported firmware
+
+| Console | Region | Firmware version | Tried on a real console |
+| --- | --- | --- | --- |
+| Mega Drive Mini | Europe | `v0.8.3-1085EU` | yes |
+| Genesis Mini | North America | `v0.8.3-1080US` | yes |
+| Mega Drive Mini | Japan | `v0.8.3-1085JP` | not yet |
+| Mega Drive Mini | Asia | `v0.8.3-1085AS` | not yet |
+| Mega Drive Mini 2 | Europe | `0371EU` | yes |
+| Genesis Mini 2 | North America | `0371US` | not yet |
+| Mega Drive Mini 2 | Japan | `0371JP` | not yet |
+
+For a first install the console has to be in its factory state. The app checks this and changes nothing if the check fails.
+
 ## First run
 
-1. **Before you start.** The app keeps its `Backups` folder next to the executable. If you already have a backup of a Mini 1 (Unbound's or a Project Lunar folder), you can point the app at it. For a Mini 2, choose its Unbound backup file.
-2. **Connect the console in FEL mode.** The app tells you how, and detects the console by itself.
-3. **Check and back up.** The app checks that it knows the console and its firmware, and reads a full backup of it.
-4. **Install.** It starts by itself after the backup. The progress shows on the TV too. Do not unplug the console from the moment it is found until the app says it is done.
+1. **Before you start.** Press **Set up my console**. The app keeps its `Backups` folder next to the executable. If you already have a backup of a Mini 1 (Unbound's or a Project Lunar folder), you can point the app at it. For a Mini 2, choose its Unbound backup file.
+2. **Connect the console in FEL mode.** The app shows the steps and finds the console by itself:
+   - Mini 1: turn the console off and unplug its USB cable, move the power switch to ON, then hold **Reset** while you plug in the USB data cable. Let go once the console is found.
+   - Mini 2: turn the console off and unplug its USB cable, move the power switch to ON and hold **Reset**, plug the micro-USB power cable into the rear port, plug the USB A to A cable (already in the PC) into port 2, then let go of **Reset**.
+3. **Check and back up.** The app checks that it knows the console and its firmware, and reads a backup of it.
+4. **Install.** It starts by itself after the backup. The progress shows on the TV too. Do not unplug the console or close the app until it says it is done. If the console does not restart by itself, turn it off and on.
 
 If the app cannot talk to the console, it says why. A missing USB driver on Windows is the most common cause.
 
@@ -54,11 +70,13 @@ If the app cannot talk to the console, it says why. A missing USB driver on Wind
 
 Choose **Uninstall Unbound** for your console in the app. The console returns to the factory state recorded in the backup, and the backup stays where it is.
 
+For now, a console can only be managed from the PC that installed it.
+
 Keep the `Backups` folder: it is the only copy of your console's original data, and it is how the app knows your consoles. If you move the app to another folder, move its `Backups` and `Collections` folders with it.
 
 ## Source code
 
-The source code is not in this repository yet.
+The source code is not in this repository yet. [CONTRIBUTING.md](CONTRIBUTING.md) says how to report a problem and what must never be sent.
 
 ## Licence
 
