@@ -9,7 +9,7 @@
 
 A desktop app that puts your own games, more systems and a few console settings on the Sega Mega Drive Mini and Mega Drive Mini 2, without the Project Lunar tools and without hakchi.
 
-> **Status: in testing.** There is no public download yet. The work covers the Mega Drive Mini (the 2019 console, "Mini 1") and the Mega Drive Mini 2, from a Windows PC. Other operating systems come later.
+> **Status: alpha.** [Download Unbound 0.1.3-alpha](https://github.com/DefKorns/Unbound/releases/tag/v0.1.3-alpha). Expect problems and please report them. It covers the Mega Drive Mini (the 2019 console, "Mini 1") and the Mega Drive Mini 2, from a Windows PC. A Linux build is included but has not been tried.
 
 ## Why Unbound exists
 
@@ -31,8 +31,8 @@ Unbound starts from that gap. The aim is to fix what stayed broken and to improv
 
 - A Mega Drive Mini or a Mega Drive Mini 2 (or their Genesis versions).
 - A USB cable that carries data. The cable that comes with the console won't work. The Mini 2 needs a USB A to A cable, plugged into the player 2 controller port, not the micro-USB port.
-- A Windows PC. Unbound is portable: unzip it and run it, there is no installer.
-- Free disk space for the console backup: about 19 GB for a Mini 2, much less for a Mini 1. The app shows the exact figure before it starts.
+- A 64-bit Windows PC, or Linux (not tried yet).
+- Free disk space: about 19 GB for a Mini 2 backup, plus about 11 GB while its factory games are unpacked; much less for a Mini 1. The app shows the backup figure before it starts.
 - Your own games. Unbound ships no ROMs, no firmware, no BIOS files and no cover art.
 
 ## Supported firmware
@@ -49,6 +49,22 @@ Unbound starts from that gap. The aim is to fix what stayed broken and to improv
 
 For a first install the console has to be in its factory state. The app checks this and changes nothing if the check fails.
 
+## Download and install
+
+Get the file for your system from the [release page](https://github.com/DefKorns/Unbound/releases/tag/v0.1.3-alpha):
+
+| File | For |
+| --- | --- |
+| `Unbound-0.1.3-alpha-win-x64.zip` | Windows, 64-bit |
+| `Unbound-0.1.3-alpha-linux-x64.tar.gz` | Linux, 64-bit |
+
+There is no installer and you don't need .NET: unpack it into a folder you can write to and run `Unbound.exe` (Windows) or `Unbound` (Linux). RetroArch is included.
+
+- Windows: the console in FEL mode needs a WinUSB driver, for example installed with [Zadig](https://zadig.akeo.ie/).
+- Linux: `libusb-1.0` and permission to open the USB device (a udev rule, or root).
+
+To update from an earlier version, close Unbound and copy the contents of the new folder over your current one. Do not delete the old folder: your console backup is in it.
+
 ## First run
 
 1. **Before you start.** Press **Set up my console**. The app keeps its `Backups` folder next to the executable. If you already have a backup of a Mini 1 (Unbound's or a Project Lunar folder), you can point the app at it. For a Mini 2, choose its Unbound backup file.
@@ -58,11 +74,11 @@ For a first install the console has to be in its factory state. The app checks t
 3. **Check and back up.** The app checks that it knows the console and its firmware, and reads a backup of it.
 4. **Install.** It starts by itself after the backup. The progress shows on the TV too. Do not unplug the console or close the app until it says it is done. If the console does not restart by itself, turn it off and on.
 
-If the app cannot talk to the console, it says why. A missing USB driver on Windows is the most common cause.
+If the app cannot talk to the console, it says why. On Windows, a missing USB driver is the most common cause.
 
 ## Your games
 
-- Drag a ROM into the app window, or use **Add game**. The app reads the ROM, looks it up (a bundled database first, then ScreenScraper or TheGamesDB) and fills in the form. You can enter your own ScreenScraper account in Settings; the password is kept in the Windows Credential Manager.
+- Drag a ROM into the app window, or use **Add game**. The app reads the ROM, looks it up (a bundled database first, then ScreenScraper or TheGamesDB) and fills in the form. You can enter your own ScreenScraper account in Settings; the password is kept in your system's credential store (the Windows Credential Manager, or the Linux Secret Service).
 - Sega CD and some other systems need BIOS files that the app cannot provide. Put them in the `Bios` folder next to the executable; at the next Sync the app offers to copy them to the console.
 - Your dumps are never modified. The app keeps its own copies next to the executable.
 
