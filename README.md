@@ -9,7 +9,7 @@
 
 A desktop app that puts your own games, more systems and a few console settings on the Sega Mega Drive Mini and Mega Drive Mini 2, without the Project Lunar tools and without hakchi.
 
-> **Status: alpha.** [Download Unbound 0.1.3-alpha](https://github.com/DefKorns/Unbound/releases/tag/v0.1.3-alpha). Expect problems and please report them. It covers the Mega Drive Mini (the 2019 console, "Mini 1") and the Mega Drive Mini 2, from a Windows PC. A Linux build is included but has not been tried.
+> **Status: alpha.** [Download Unbound 0.1.4-alpha](https://github.com/DefKorns/Unbound/releases/tag/v0.1.4-alpha). Expect problems and please report them. It covers the Mega Drive Mini (the 2019 console, "Mini 1") and the Mega Drive Mini 2, from a Windows PC. A Linux build is included but has not been tried.
 
 ## Why Unbound exists
 
@@ -51,19 +51,19 @@ For a first install the console has to be in its factory state. The app checks t
 
 ## Download and install
 
-Get the file for your system from the [release page](https://github.com/DefKorns/Unbound/releases/tag/v0.1.3-alpha):
+Get the file for your system from the [release page](https://github.com/DefKorns/Unbound/releases/tag/v0.1.4-alpha):
 
 | File | For |
 | --- | --- |
-| `Unbound-0.1.3-alpha-win-x64.zip` | Windows, 64-bit |
-| `Unbound-0.1.3-alpha-linux-x64.tar.gz` | Linux, 64-bit |
+| `Unbound-0.1.4-alpha-win-x64.zip` | Windows, 64-bit |
+| `Unbound-0.1.4-alpha-linux-x64.tar.gz` | Linux, 64-bit |
 
 There is no installer and you don't need .NET: unpack it into a folder you can write to and run `Unbound.exe` (Windows) or `Unbound` (Linux). RetroArch is included.
 
 - Windows: the console in FEL mode needs a WinUSB driver, for example installed with [Zadig](https://zadig.akeo.ie/).
 - Linux: `libusb-1.0` and permission to open the USB device (a udev rule, or root).
 
-To update from an earlier version, close Unbound and copy the contents of the new folder over your current one. Do not delete the old folder: your console backup is in it.
+From 0.1.4-alpha the app can check for new versions and update itself. To update from 0.1.3 or earlier, close Unbound and copy the contents of the new folder over your current one. Do not delete the old folder: your console backup is in it.
 
 ## First run
 
