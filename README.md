@@ -9,7 +9,7 @@
 
 Your own games, more systems and a few console settings on the Mega Drive Mini and Mega Drive Mini 2, from a desktop app.
 
-> **Status: alpha.** [Download Unbound 0.1.5-alpha](https://github.com/DefKorns/Unbound/releases/tag/v0.1.5-alpha), then read [INSTALL.md](INSTALL.md).
+> **Status: alpha.** [Download Unbound 0.1.5-alpha.1](https://github.com/DefKorns/Unbound/releases/tag/v0.1.5-alpha.1), then read [INSTALL.md](INSTALL.md).
 
 ## Features
 
